@@ -1,0 +1,1689 @@
+{
+  "scope": "diagnostic only; no verified fares",
+  "counts": {
+    "empty_unconfirmed": 4,
+    "nonempty": 4
+  },
+  "candidates": [
+    {
+      "query": "2026-12-25/2027-01-02",
+      "origin": "PVG",
+      "destination": "IST",
+      "marketing_codes": [
+        "EK",
+        "EK",
+        "EK",
+        "EK"
+      ],
+      "price": 4822.0,
+      "currency": "CNY",
+      "classification": "reference_only_operating_carriers_and_fees_unverified",
+      "flight": {
+        "price": 4822.0,
+        "currency": "CNY",
+        "duration": 2225,
+        "stops": 2,
+        "outbound": {
+          "duration": 1240,
+          "stops": 1,
+          "legs": [
+            {
+              "departure_airport": {
+                "code": "PVG",
+                "name": "Shanghai Pudong International Airport"
+              },
+              "arrival_airport": {
+                "code": "DXB",
+                "name": "Dubai International Airport"
+              },
+              "departure_time": "2026-12-25T06:15:00",
+              "arrival_time": "2026-12-25T12:05:00",
+              "duration": 590,
+              "airline": {
+                "code": "EK",
+                "name": "Emirates"
+              },
+              "flight_number": "305",
+              "aircraft": "Boeing 777",
+              "legroom": "32 inches",
+              "cabin": "ECONOMY",
+              "amenities": {
+                "wifi": true,
+                "power": true,
+                "usb_power": true,
+                "in_seat_video": true,
+                "on_demand_video": true,
+                "legroom_rating": 3,
+                "wifi_tier": "paid",
+                "power_type": "plug_and_usb",
+                "video_type": "on_demand",
+                "seat_quality": "above_average",
+                "legroom_inches": 32
+              }
+            },
+            {
+              "departure_airport": {
+                "code": "DXB",
+                "name": "Dubai International Airport"
+              },
+              "arrival_airport": {
+                "code": "IST",
+                "name": "Istanbul Airport"
+              },
+              "departure_time": "2026-12-25T17:45:00",
+              "arrival_time": "2026-12-25T21:55:00",
+              "duration": 310,
+              "airline": {
+                "code": "EK",
+                "name": "Emirates"
+              },
+              "flight_number": "117",
+              "aircraft": "Airbus A350",
+              "legroom": "32 inches",
+              "cabin": "ECONOMY",
+              "amenities": {
+                "wifi": true,
+                "power": true,
+                "usb_power": true,
+                "in_seat_video": true,
+                "on_demand_video": true,
+                "legroom_rating": 3,
+                "wifi_tier": "paid",
+                "power_type": "usb",
+                "video_type": "on_demand",
+                "seat_quality": "above_average",
+                "legroom_inches": 32
+              }
+            }
+          ],
+          "layovers": [
+            {
+              "airport": {
+                "code": "DXB",
+                "name": "Dubai International Airport"
+              },
+              "duration": 340
+            }
+          ]
+        },
+        "return": {
+          "duration": 985,
+          "stops": 1,
+          "legs": [
+            {
+              "departure_airport": {
+                "code": "IST",
+                "name": "Istanbul Airport"
+              },
+              "arrival_airport": {
+                "code": "DXB",
+                "name": "Dubai International Airport"
+              },
+              "departure_time": "2027-01-02T23:40:00",
+              "arrival_time": "2027-01-03T04:55:00",
+              "duration": 255,
+              "airline": {
+                "code": "EK",
+                "name": "Emirates"
+              },
+              "flight_number": "118",
+              "aircraft": "Airbus A350",
+              "legroom": "32 inches",
+              "cabin": "ECONOMY",
+              "amenities": {
+                "wifi": true,
+                "power": true,
+                "usb_power": true,
+                "in_seat_video": true,
+                "on_demand_video": true,
+                "legroom_rating": 3,
+                "wifi_tier": "paid",
+                "power_type": "usb",
+                "video_type": "on_demand",
+                "seat_quality": "above_average",
+                "legroom_inches": 32
+              }
+            },
+            {
+              "departure_airport": {
+                "code": "DXB",
+                "name": "Dubai International Airport"
+              },
+              "arrival_airport": {
+                "code": "PVG",
+                "name": "Shanghai Pudong International Airport"
+              },
+              "departure_time": "2027-01-03T09:15:00",
+              "arrival_time": "2027-01-03T21:05:00",
+              "duration": 470,
+              "airline": {
+                "code": "EK",
+                "name": "Emirates"
+              },
+              "flight_number": "304",
+              "aircraft": "Boeing 777",
+              "legroom": "32 inches",
+              "cabin": "ECONOMY",
+              "amenities": {
+                "wifi": true,
+                "power": true,
+                "usb_power": true,
+                "in_seat_video": true,
+                "on_demand_video": true,
+                "legroom_rating": 3,
+                "wifi_tier": "paid",
+                "power_type": "plug_and_usb",
+                "video_type": "on_demand",
+                "seat_quality": "above_average",
+                "legroom_inches": 32
+              }
+            }
+          ],
+          "layovers": [
+            {
+              "airport": {
+                "code": "DXB",
+                "name": "Dubai International Airport"
+              },
+              "duration": 260
+            }
+          ]
+        },
+        "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpgEgoyMDI2LTEyLTI1Ih8KA1BWRxIKMjAyNi0xMi0yNRoDRFhCKgJFSzIDMzA1Ih8KA0RYQhIKMjAyNi0xMi0yNRoDSVNUKgJFSzIDMTE3agcIARIDUFZHcgcIARIDSVNUGmASCjIwMjctMDEtMDIiHwoDSVNUEgoyMDI3LTAxLTAyGgNEWEIqAkVLMgMxMTgiHwoDRFhCEgoyMDI3LTAxLTAzGgNQVkcqAkVLMgMzMDRqBwgBEgNJU1RyBwgBEgNQVkdAAUgBcAGCAQsI____________AZgBAQ&curr=CNY&gl=CN"
+      }
+    },
+    {
+      "query": "2026-12-25/2027-01-02",
+      "origin": "PVG",
+      "destination": "IST",
+      "marketing_codes": [
+        "EK",
+        "EK",
+        "EK",
+        "EK"
+      ],
+      "price": 4822.0,
+      "currency": "CNY",
+      "classification": "reference_only_operating_carriers_and_fees_unverified",
+      "flight": {
+        "price": 4822.0,
+        "currency": "CNY",
+        "duration": 2080,
+        "stops": 2,
+        "outbound": {
+          "duration": 1240,
+          "stops": 1,
+          "legs": [
+            {
+              "departure_airport": {
+                "code": "PVG",
+                "name": "Shanghai Pudong International Airport"
+              },
+              "arrival_airport": {
+                "code": "DXB",
+                "name": "Dubai International Airport"
+              },
+              "departure_time": "2026-12-25T06:15:00",
+              "arrival_time": "2026-12-25T12:05:00",
+              "duration": 590,
+              "airline": {
+                "code": "EK",
+                "name": "Emirates"
+              },
+              "flight_number": "305",
+              "aircraft": "Boeing 777",
+              "legroom": "32 inches",
+              "cabin": "ECONOMY",
+              "amenities": {
+                "wifi": true,
+                "power": true,
+                "usb_power": true,
+                "in_seat_video": true,
+                "on_demand_video": true,
+                "legroom_rating": 3,
+                "wifi_tier": "paid",
+                "power_type": "plug_and_usb",
+                "video_type": "on_demand",
+                "seat_quality": "above_average",
+                "legroom_inches": 32
+              }
+            },
+            {
+              "departure_airport": {
+                "code": "DXB",
+                "name": "Dubai International Airport"
+              },
+              "arrival_airport": {
+                "code": "IST",
+                "name": "Istanbul Airport"
+              },
+              "departure_time": "2026-12-25T17:45:00",
+              "arrival_time": "2026-12-25T21:55:00",
+              "duration": 310,
+              "airline": {
+                "code": "EK",
+                "name": "Emirates"
+              },
+              "flight_number": "117",
+              "aircraft": "Airbus A350",
+              "legroom": "32 inches",
+              "cabin": "ECONOMY",
+              "amenities": {
+                "wifi": true,
+                "power": true,
+                "usb_power": true,
+                "in_seat_video": true,
+                "on_demand_video": true,
+                "legroom_rating": 3,
+                "wifi_tier": "paid",
+                "power_type": "usb",
+                "video_type": "on_demand",
+                "seat_quality": "above_average",
+                "legroom_inches": 32
+              }
+            }
+          ],
+          "layovers": [
+            {
+              "airport": {
+                "code": "DXB",
+                "name": "Dubai International Airport"
+              },
+              "duration": 340
+            }
+          ]
+        },
+        "return": {
+          "duration": 840,
+          "stops": 1,
+          "legs": [
+            {
+              "departure_airport": {
+                "code": "IST",
+                "name": "Istanbul Airport"
+              },
+              "arrival_airport": {
+                "code": "DXB",
+                "name": "Dubai International Airport"
+              },
+              "departure_time": "2027-01-02T20:05:00",
+              "arrival_time": "2027-01-03T01:20:00",
+              "duration": 255,
+              "airline": {
+                "code": "EK",
+                "name": "Emirates"
+              },
+              "flight_number": "122",
+              "aircraft": "Boeing 777",
+              "legroom": "32 inches",
+              "cabin": "ECONOMY",
+              "amenities": {
+                "wifi": true,
+                "power": true,
+                "usb_power": true,
+                "in_seat_video": true,
+                "on_demand_video": true,
+                "legroom_rating": 3,
+                "wifi_tier": "paid",
+                "power_type": "plug_and_usb",
+                "video_type": "on_demand",
+                "seat_quality": "above_average",
+                "legroom_inches": 32
+              }
+            },
+            {
+              "departure_airport": {
+                "code": "DXB",
+                "name": "Dubai International Airport"
+              },
+              "arrival_airport": {
+                "code": "PVG",
+                "name": "Shanghai Pudong International Airport"
+              },
+              "departure_time": "2027-01-03T03:10:00",
+              "arrival_time": "2027-01-03T15:05:00",
+              "duration": 475,
+              "airline": {
+                "code": "EK",
+                "name": "Emirates"
+              },
+              "flight_number": "302",
+              "aircraft": "Airbus A380",
+              "legroom": "32 inches",
+              "cabin": "ECONOMY",
+              "amenities": {
+                "wifi": true,
+                "power": true,
+                "usb_power": true,
+                "in_seat_video": true,
+                "on_demand_video": true,
+                "legroom_rating": 3,
+                "wifi_tier": "paid",
+                "power_type": "plug_and_usb",
+                "video_type": "on_demand",
+                "seat_quality": "above_average",
+                "legroom_inches": 32
+              }
+            }
+          ],
+          "layovers": [
+            {
+              "airport": {
+                "code": "DXB",
+                "name": "Dubai International Airport"
+              },
+              "duration": 110
+            }
+          ]
+        },
+        "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpgEgoyMDI2LTEyLTI1Ih8KA1BWRxIKMjAyNi0xMi0yNRoDRFhCKgJFSzIDMzA1Ih8KA0RYQhIKMjAyNi0xMi0yNRoDSVNUKgJFSzIDMTE3agcIARIDUFZHcgcIARIDSVNUGmASCjIwMjctMDEtMDIiHwoDSVNUEgoyMDI3LTAxLTAyGgNEWEIqAkVLMgMxMjIiHwoDRFhCEgoyMDI3LTAxLTAzGgNQVkcqAkVLMgMzMDJqBwgBEgNJU1RyBwgBEgNQVkdAAUgBcAGCAQsI____________AZgBAQ&curr=CNY&gl=CN"
+      }
+    },
+    {
+      "query": "2026-12-25/2027-01-02",
+      "origin": "PVG",
+      "destination": "IST",
+      "marketing_codes": [
+        "EK",
+        "EK",
+        "A3",
+        "A3",
+        "LX"
+      ],
+      "price": 4822.0,
+      "currency": "CNY",
+      "classification": "reference_only_operating_carriers_and_fees_unverified",
+      "flight": {
+        "price": 4822.0,
+        "currency": "CNY",
+        "duration": 2450,
+        "stops": 3,
+        "outbound": {
+          "duration": 1240,
+          "stops": 1,
+          "legs": [
+            {
+              "departure_airport": {
+                "code": "PVG",
+                "name": "Shanghai Pudong International Airport"
+              },
+              "arrival_airport": {
+                "code": "DXB",
+                "name": "Dubai International Airport"
+              },
+              "departure_time": "2026-12-25T06:15:00",
+              "arrival_time": "2026-12-25T12:05:00",
+              "duration": 590,
+              "airline": {
+                "code": "EK",
+                "name": "Emirates"
+              },
+              "flight_number": "305",
+              "aircraft": "Boeing 777",
+              "legroom": "32 inches",
+              "cabin": "ECONOMY",
+              "amenities": {
+                "wifi": true,
+                "power": true,
+                "usb_power": true,
+                "in_seat_video": true,
+                "on_demand_video": true,
+                "legroom_rating": 3,
+                "wifi_tier": "paid",
+                "power_type": "plug_and_usb",
+                "video_type": "on_demand",
+                "seat_quality": "above_average",
+                "legroom_inches": 32
+              }
+            },
+            {
+              "departure_airport": {
+                "code": "DXB",
+                "name": "Dubai International Airport"
+              },
+              "arrival_airport": {
+                "code": "IST",
+                "name": "Istanbul Airport"
+              },
+              "departure_time": "2026-12-25T17:45:00",
+              "arrival_time": "2026-12-25T21:55:00",
+              "duration": 310,
+              "airline": {
+                "code": "EK",
+                "name": "Emirates"
+              },
+              "flight_number": "117",
+              "aircraft": "Airbus A350",
+              "legroom": "32 inches",
+              "cabin": "ECONOMY",
+              "amenities": {
+                "wifi": true,
+                "power": true,
+                "usb_power": true,
+                "in_seat_video": true,
+                "on_demand_video": true,
+                "legroom_rating": 3,
+                "wifi_tier": "paid",
+                "power_type": "usb",
+                "video_type": "on_demand",
+                "seat_quality": "above_average",
+                "legroom_inches": 32
+              }
+            }
+          ],
+          "layovers": [
+            {
+              "airport": {
+                "code": "DXB",
+                "name": "Dubai International Airport"
+              },
+              "duration": 340
+            }
+          ]
+        },
+        "return": {
+          "duration": 1210,
+          "stops": 2,
+          "legs": [
+            {
+              "departure_airport": {
+                "code": "IST",
+                "name": "Istanbul Airport"
+              },
+              "arrival_airport": {
+                "code": "ATH",
+                "name": "Eleftherios Venizelos International Airport"
+              },
+              "departure_time": "2027-01-02T06:30:00",
+              "arrival_time": "2027-01-02T07:00:00",
+              "duration": 90,
+              "airline": {
+                "code": "A3",
+                "name": "Aegean Airlines"
+              },
+              "flight_number": "999",
+              "aircraft": "Airbus A320neo",
+              "legroom": "28 inches",
+              "cabin": "ECONOMY",
+              "amenities": {
+                "wifi": true,
+                "power": true,
+                "usb_power": true,
+                "in_seat_video": false,
+                "legroom_rating": 2,
+                "wifi_tier": "free",
+                "power_type": "usb",
+                "video_type": "stream_to_device",
+                "seat_quality": "below_average",
+                "legroom_inches": 28
+              }
+            },
+            {
+              "departure_airport": {
+                "code": "ATH",
+                "name": "Eleftherios Venizelos International Airport"
+              },
+              "arrival_airport": {
+                "code": "ZRH",
+                "name": "Zurich Airport"
+              },
+              "departure_time": "2027-01-02T08:30:00",
+              "arrival_time": "2027-01-02T10:20:00",
+              "duration": 170,
+              "airline": {
+                "code": "A3",
+                "name": "Aegean Airlines"
+              },
+              "flight_number": "850",
+              "aircraft": "Airbus A320neo",
+              "legroom": "30 inches",
+              "cabin": "BUSINESS",
+              "amenities": {
+                "wifi": true,
+                "power": true,
+                "usb_power": true,
+                "in_seat_video": false,
+                "legroom_rating": 1,
+                "wifi_tier": "free",
+                "power_type": "usb",
+                "video_type": "stream_to_device",
+                "seat_quality": "average",
+                "legroom_inches": 30
+              }
+            },
+            {
+              "departure_airport": {
+                "code": "ZRH",
+                "name": "Zurich Airport"
+              },
+              "arrival_airport": {
+                "code": "PVG",
+                "name": "Shanghai Pudong International Airport"
+              },
+              "departure_time": "2027-01-02T12:55:00",
+              "arrival_time": "2027-01-03T07:40:00",
+              "duration": 705,
+              "airline": {
+                "code": "LX",
+                "name": "Swiss International Air Lines"
+              },
+              "flight_number": "188",
+              "aircraft": "Airbus A350",
+              "legroom": "31 inches",
+              "cabin": "ECONOMY",
+              "amenities": {
+                "wifi": true,
+                "power": true,
+                "usb_power": true,
+                "in_seat_video": true,
+                "on_demand_video": true,
+                "legroom_rating": 1,
+                "wifi_tier": "paid",
+                "power_type": "usb",
+                "video_type": "on_demand",
+                "seat_quality": "average",
+                "legroom_inches": 31
+              }
+            }
+          ],
+          "layovers": [
+            {
+              "airport": {
+                "code": "ATH",
+                "name": "Eleftherios Venizelos International Airport"
+              },
+              "duration": 90
+            },
+            {
+              "airport": {
+                "code": "ZRH",
+                "name": "Zurich Airport"
+              },
+              "duration": 155
+            }
+          ]
+        },
+        "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpgEgoyMDI2LTEyLTI1Ih8KA1BWRxIKMjAyNi0xMi0yNRoDRFhCKgJFSzIDMzA1Ih8KA0RYQhIKMjAyNi0xMi0yNRoDSVNUKgJFSzIDMTE3agcIARIDUFZHcgcIARIDSVNUGoEBEgoyMDI3LTAxLTAyIh8KA0lTVBIKMjAyNy0wMS0wMhoDQVRIKgJBMzIDOTk5Ih8KA0FUSBIKMjAyNy0wMS0wMhoDWlJIKgJBMzIDODUwIh8KA1pSSBIKMjAyNy0wMS0wMhoDUFZHKgJMWDIDMTg4agcIARIDSVNUcgcIARIDUFZHQAFIAXABggELCP___________wGYAQE&curr=CNY&gl=CN"
+      }
+    },
+    {
+      "query": "2026-12-25/2027-01-02",
+      "origin": "PVG",
+      "destination": "IST",
+      "marketing_codes": [
+        "QR",
+        "QR",
+        "QR",
+        "QR"
+      ],
+      "price": 5020.0,
+      "currency": "CNY",
+      "classification": "reference_only_operating_carriers_and_fees_unverified",
+      "flight": {
+        "price": 5020.0,
+        "currency": "CNY",
+        "duration": 3010,
+        "stops": 2,
+        "outbound": {
+          "duration": 1380,
+          "stops": 1,
+          "legs": [
+            {
+              "departure_airport": {
+                "code": "PVG",
+                "name": "Shanghai Pudong International Airport"
+              },
+              "arrival_airport": {
+                "code": "DOH",
+                "name": "Hamad International Airport"
+              },
+              "departure_time": "2026-12-25T18:20:00",
+              "arrival_time": "2026-12-25T23:50:00",
+              "duration": 630,
+              "airline": {
+                "code": "QR",
+                "name": "Qatar Airways"
+              },
+              "flight_number": "869",
+              "aircraft": "Boeing 777",
+              "legroom": "31 inches",
+              "cabin": "ECONOMY",
+              "amenities": {
+                "power": true,
+                "usb_power": true,
+                "in_seat_video": true,
+                "on_demand_video": true,
+                "legroom_rating": 1,
+                "power_type": "plug_and_usb",
+                "video_type": "on_demand",
+                "seat_quality": "average",
+                "legroom_inches": 31
+              }
+            },
+            {
+              "departure_airport": {
+                "code": "DOH",
+                "name": "Hamad International Airport"
+              },
+              "arrival_airport": {
+                "code": "IST",
+                "name": "Istanbul Airport"
+              },
+              "departure_time": "2026-12-26T07:35:00",
+              "arrival_time": "2026-12-26T12:20:00",
+              "duration": 285,
+              "airline": {
+                "code": "QR",
+                "name": "Qatar Airways"
+              },
+              "flight_number": "239",
+              "aircraft": "Boeing 777",
+              "legroom": "31 inches",
+              "cabin": "ECONOMY",
+              "amenities": {
+                "power": true,
+                "usb_power": true,
+                "in_seat_video": true,
+                "on_demand_video": true,
+                "legroom_rating": 1,
+                "power_type": "plug_and_usb",
+                "video_type": "on_demand",
+                "seat_quality": "average",
+                "legroom_inches": 31
+              }
+            }
+          ],
+          "layovers": [
+            {
+              "airport": {
+                "code": "DOH",
+                "name": "Hamad International Airport"
+              },
+              "duration": 465,
+              "overnight": true
+            }
+          ]
+        },
+        "return": {
+          "duration": 1630,
+          "stops": 1,
+          "legs": [
+            {
+              "departure_airport": {
+                "code": "IST",
+                "name": "Istanbul Airport"
+              },
+              "arrival_airport": {
+                "code": "DOH",
+                "name": "Hamad International Airport"
+              },
+              "departure_time": "2027-01-02T13:50:00",
+              "arrival_time": "2027-01-02T18:05:00",
+              "duration": 255,
+              "airline": {
+                "code": "QR",
+                "name": "Qatar Airways"
+              },
+              "flight_number": "240",
+              "aircraft": "Boeing 777",
+              "legroom": "31 inches",
+              "cabin": "ECONOMY",
+              "amenities": {
+                "power": true,
+                "usb_power": true,
+                "in_seat_video": true,
+                "on_demand_video": true,
+                "legroom_rating": 1,
+                "power_type": "plug_and_usb",
+                "video_type": "on_demand",
+                "seat_quality": "average",
+                "legroom_inches": 31
+              }
+            },
+            {
+              "departure_airport": {
+                "code": "DOH",
+                "name": "Hamad International Airport"
+              },
+              "arrival_airport": {
+                "code": "PVG",
+                "name": "Shanghai Pudong International Airport"
+              },
+              "departure_time": "2027-01-03T09:00:00",
+              "arrival_time": "2027-01-03T22:00:00",
+              "duration": 480,
+              "airline": {
+                "code": "QR",
+                "name": "Qatar Airways"
+              },
+              "flight_number": "872",
+              "aircraft": "Boeing 777",
+              "legroom": "31 inches",
+              "cabin": "ECONOMY",
+              "amenities": {
+                "power": true,
+                "usb_power": true,
+                "in_seat_video": true,
+                "on_demand_video": true,
+                "legroom_rating": 1,
+                "power_type": "plug_and_usb",
+                "video_type": "on_demand",
+                "seat_quality": "average",
+                "legroom_inches": 31
+              }
+            }
+          ],
+          "layovers": [
+            {
+              "airport": {
+                "code": "DOH",
+                "name": "Hamad International Airport"
+              },
+              "duration": 895,
+              "overnight": true
+            }
+          ]
+        },
+        "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpgEgoyMDI2LTEyLTI1Ih8KA1BWRxIKMjAyNi0xMi0yNRoDRE9IKgJRUjIDODY5Ih8KA0RPSBIKMjAyNi0xMi0yNhoDSVNUKgJRUjIDMjM5agcIARIDUFZHcgcIARIDSVNUGmASCjIwMjctMDEtMDIiHwoDSVNUEgoyMDI3LTAxLTAyGgNET0gqAlFSMgMyNDAiHwoDRE9IEgoyMDI3LTAxLTAzGgNQVkcqAlFSMgM4NzJqBwgBEgNJU1RyBwgBEgNQVkdAAUgBcAGCAQsI____________AZgBAQ&curr=CNY&gl=CN"
+      }
+    },
+    {
+      "query": "2026-12-25/2027-01-02",
+      "origin": "PVG",
+      "destination": "IST",
+      "marketing_codes": [
+        "QR",
+        "QR",
+        "QR",
+        "QR"
+      ],
+      "price": 5020.0,
+      "currency": "CNY",
+      "classification": "reference_only_operating_carriers_and_fees_unverified",
+      "flight": {
+        "price": 5020.0,
+        "currency": "CNY",
+        "duration": 2630,
+        "stops": 2,
+        "outbound": {
+          "duration": 1380,
+          "stops": 1,
+          "legs": [
+            {
+              "departure_airport": {
+                "code": "PVG",
+                "name": "Shanghai Pudong International Airport"
+              },
+              "arrival_airport": {
+                "code": "DOH",
+                "name": "Hamad International Airport"
+              },
+              "departure_time": "2026-12-25T18:20:00",
+              "arrival_time": "2026-12-25T23:50:00",
+              "duration": 630,
+              "airline": {
+                "code": "QR",
+                "name": "Qatar Airways"
+              },
+              "flight_number": "869",
+              "aircraft": "Boeing 777",
+              "legroom": "31 inches",
+              "cabin": "ECONOMY",
+              "amenities": {
+                "power": true,
+                "usb_power": true,
+                "in_seat_video": true,
+                "on_demand_video": true,
+                "legroom_rating": 1,
+                "power_type": "plug_and_usb",
+                "video_type": "on_demand",
+                "seat_quality": "average",
+                "legroom_inches": 31
+              }
+            },
+            {
+              "departure_airport": {
+                "code": "DOH",
+                "name": "Hamad International Airport"
+              },
+              "arrival_airport": {
+                "code": "IST",
+                "name": "Istanbul Airport"
+              },
+              "departure_time": "2026-12-26T07:35:00",
+              "arrival_time": "2026-12-26T12:20:00",
+              "duration": 285,
+              "airline": {
+                "code": "QR",
+                "name": "Qatar Airways"
+              },
+              "flight_number": "239",
+              "aircraft": "Boeing 777",
+              "legroom": "31 inches",
+              "cabin": "ECONOMY",
+              "amenities": {
+                "power": true,
+                "usb_power": true,
+                "in_seat_video": true,
+                "on_demand_video": true,
+                "legroom_rating": 1,
+                "power_type": "plug_and_usb",
+                "video_type": "on_demand",
+                "seat_quality": "average",
+                "legroom_inches": 31
+              }
+            }
+          ],
+          "layovers": [
+            {
+              "airport": {
+                "code": "DOH",
+                "name": "Hamad International Airport"
+              },
+              "duration": 465,
+              "overnight": true
+            }
+          ]
+        },
+        "return": {
+          "duration": 1250,
+          "stops": 1,
+          "legs": [
+            {
+              "departure_airport": {
+                "code": "IST",
+                "name": "Istanbul Airport"
+              },
+              "arrival_airport": {
+                "code": "DOH",
+                "name": "Hamad International Airport"
+              },
+              "departure_time": "2027-01-02T20:10:00",
+              "arrival_time": "2027-01-03T00:25:00",
+              "duration": 255,
+              "airline": {
+                "code": "QR",
+                "name": "Qatar Airways"
+              },
+              "flight_number": "246",
+              "aircraft": "Boeing 777",
+              "legroom": "31 inches",
+              "cabin": "ECONOMY",
+              "amenities": {
+                "power": true,
+                "usb_power": true,
+                "in_seat_video": true,
+                "on_demand_video": true,
+                "legroom_rating": 1,
+                "power_type": "plug_and_usb",
+                "video_type": "on_demand",
+                "seat_quality": "average",
+                "legroom_inches": 31
+              }
+            },
+            {
+              "departure_airport": {
+                "code": "DOH",
+                "name": "Hamad International Airport"
+              },
+              "arrival_airport": {
+                "code": "PVG",
+                "name": "Shanghai Pudong International Airport"
+              },
+              "departure_time": "2027-01-03T09:00:00",
+              "arrival_time": "2027-01-03T22:00:00",
+              "duration": 480,
+              "airline": {
+                "code": "QR",
+                "name": "Qatar Airways"
+              },
+              "flight_number": "872",
+              "aircraft": "Boeing 777",
+              "legroom": "31 inches",
+              "cabin": "ECONOMY",
+              "amenities": {
+                "power": true,
+                "usb_power": true,
+                "in_seat_video": true,
+                "on_demand_video": true,
+                "legroom_rating": 1,
+                "power_type": "plug_and_usb",
+                "video_type": "on_demand",
+                "seat_quality": "average",
+                "legroom_inches": 31
+              }
+            }
+          ],
+          "layovers": [
+            {
+              "airport": {
+                "code": "DOH",
+                "name": "Hamad International Airport"
+              },
+              "duration": 515
+            }
+          ]
+        },
+        "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpgEgoyMDI2LTEyLTI1Ih8KA1BWRxIKMjAyNi0xMi0yNRoDRE9IKgJRUjIDODY5Ih8KA0RPSBIKMjAyNi0xMi0yNhoDSVNUKgJRUjIDMjM5agcIARIDUFZHcgcIARIDSVNUGmASCjIwMjctMDEtMDIiHwoDSVNUEgoyMDI3LTAxLTAyGgNET0gqAlFSMgMyNDYiHwoDRE9IEgoyMDI3LTAxLTAzGgNQVkcqAlFSMgM4NzJqBwgBEgNJU1RyBwgBEgNQVkdAAUgBcAGCAQsI____________AZgBAQ&curr=CNY&gl=CN"
+      }
+    },
+    {
+      "query": "2026-12-25/2027-01-02",
+      "origin": "PVG",
+      "destination": "IST",
+      "marketing_codes": [
+        "QR",
+        "QR",
+        "QR",
+        "QR"
+      ],
+      "price": 5020.0,
+      "currency": "CNY",
+      "classification": "reference_only_operating_carriers_and_fees_unverified",
+      "flight": {
+        "price": 5020.0,
+        "currency": "CNY",
+        "duration": 2190,
+        "stops": 2,
+        "outbound": {
+          "duration": 1380,
+          "stops": 1,
+          "legs": [
+            {
+              "departure_airport": {
+                "code": "PVG",
+                "name": "Shanghai Pudong International Airport"
+              },
+              "arrival_airport": {
+                "code": "DOH",
+                "name": "Hamad International Airport"
+              },
+              "departure_time": "2026-12-25T18:20:00",
+              "arrival_time": "2026-12-25T23:50:00",
+              "duration": 630,
+              "airline": {
+                "code": "QR",
+                "name": "Qatar Airways"
+              },
+              "flight_number": "869",
+              "aircraft": "Boeing 777",
+              "legroom": "31 inches",
+              "cabin": "ECONOMY",
+              "amenities": {
+                "power": true,
+                "usb_power": true,
+                "in_seat_video": true,
+                "on_demand_video": true,
+                "legroom_rating": 1,
+                "power_type": "plug_and_usb",
+                "video_type": "on_demand",
+                "seat_quality": "average",
+                "legroom_inches": 31
+              }
+            },
+            {
+              "departure_airport": {
+                "code": "DOH",
+                "name": "Hamad International Airport"
+              },
+              "arrival_airport": {
+                "code": "IST",
+                "name": "Istanbul Airport"
+              },
+              "departure_time": "2026-12-26T07:35:00",
+              "arrival_time": "2026-12-26T12:20:00",
+              "duration": 285,
+              "airline": {
+                "code": "QR",
+                "name": "Qatar Airways"
+              },
+              "flight_number": "239",
+              "aircraft": "Boeing 777",
+              "legroom": "31 inches",
+              "cabin": "ECONOMY",
+              "amenities": {
+                "power": true,
+                "usb_power": true,
+                "in_seat_video": true,
+                "on_demand_video": true,
+                "legroom_rating": 1,
+                "power_type": "plug_and_usb",
+                "video_type": "on_demand",
+                "seat_quality": "average",
+                "legroom_inches": 31
+              }
+            }
+          ],
+          "layovers": [
+            {
+              "airport": {
+                "code": "DOH",
+                "name": "Hamad International Airport"
+              },
+              "duration": 465,
+              "overnight": true
+            }
+          ]
+        },
+        "return": {
+          "duration": 810,
+          "stops": 1,
+          "legs": [
+            {
+              "departure_airport": {
+                "code": "IST",
+                "name": "Istanbul Airport"
+              },
+              "arrival_airport": {
+                "code": "DOH",
+                "name": "Hamad International Airport"
+              },
+              "departure_time": "2027-01-02T20:10:00",
+              "arrival_time": "2027-01-03T00:25:00",
+              "duration": 255,
+              "airline": {
+                "code": "QR",
+                "name": "Qatar Airways"
+              },
+              "flight_number": "246",
+              "aircraft": "Boeing 777",
+              "legroom": "31 inches",
+              "cabin": "ECONOMY",
+              "amenities": {
+                "power": true,
+                "usb_power": true,
+                "in_seat_video": true,
+                "on_demand_video": true,
+                "legroom_rating": 1,
+                "power_type": "plug_and_usb",
+                "video_type": "on_demand",
+                "seat_quality": "average",
+                "legroom_inches": 31
+              }
+            },
+            {
+              "departure_airport": {
+                "code": "DOH",
+                "name": "Hamad International Airport"
+              },
+              "arrival_airport": {
+                "code": "PVG",
+                "name": "Shanghai Pudong International Airport"
+              },
+              "departure_time": "2027-01-03T01:40:00",
+              "arrival_time": "2027-01-03T14:40:00",
+              "duration": 480,
+              "airline": {
+                "code": "QR",
+                "name": "Qatar Airways"
+              },
+              "flight_number": "870",
+              "aircraft": "Boeing 777",
+              "legroom": "31 inches",
+              "cabin": "ECONOMY",
+              "amenities": {
+                "power": true,
+                "usb_power": true,
+                "in_seat_video": true,
+                "on_demand_video": true,
+                "legroom_rating": 1,
+                "power_type": "plug_and_usb",
+                "video_type": "on_demand",
+                "seat_quality": "average",
+                "legroom_inches": 31
+              }
+            }
+          ],
+          "layovers": [
+            {
+              "airport": {
+                "code": "DOH",
+                "name": "Hamad International Airport"
+              },
+              "duration": 75
+            }
+          ]
+        },
+        "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpgEgoyMDI2LTEyLTI1Ih8KA1BWRxIKMjAyNi0xMi0yNRoDRE9IKgJRUjIDODY5Ih8KA0RPSBIKMjAyNi0xMi0yNhoDSVNUKgJRUjIDMjM5agcIARIDUFZHcgcIARIDSVNUGmASCjIwMjctMDEtMDIiHwoDSVNUEgoyMDI3LTAxLTAyGgNET0gqAlFSMgMyNDYiHwoDRE9IEgoyMDI3LTAxLTAzGgNQVkcqAlFSMgM4NzBqBwgBEgNJU1RyBwgBEgNQVkdAAUgBcAGCAQsI____________AZgBAQ&curr=CNY&gl=CN"
+      }
+    },
+    {
+      "query": "2026-12-25/2027-01-02",
+      "origin": "PVG",
+      "destination": "IST",
+      "marketing_codes": [
+        "QR",
+        "QR",
+        "QR",
+        "QR"
+      ],
+      "price": 5020.0,
+      "currency": "CNY",
+      "classification": "reference_only_operating_carriers_and_fees_unverified",
+      "flight": {
+        "price": 5020.0,
+        "currency": "CNY",
+        "duration": 3075,
+        "stops": 2,
+        "outbound": {
+          "duration": 1445,
+          "stops": 1,
+          "legs": [
+            {
+              "departure_airport": {
+                "code": "PVG",
+                "name": "Shanghai Pudong International Airport"
+              },
+              "arrival_airport": {
+                "code": "DOH",
+                "name": "Hamad International Airport"
+              },
+              "departure_time": "2026-12-25T23:35:00",
+              "arrival_time": "2026-12-26T05:05:00",
+              "duration": 630,
+              "airline": {
+                "code": "QR",
+                "name": "Qatar Airways"
+              },
+              "flight_number": "871",
+              "aircraft": "Boeing 777",
+              "legroom": "31 inches",
+              "cabin": "ECONOMY",
+              "amenities": {
+                "power": true,
+                "usb_power": true,
+                "in_seat_video": true,
+                "on_demand_video": true,
+                "legroom_rating": 1,
+                "power_type": "plug_and_usb",
+                "video_type": "on_demand",
+                "seat_quality": "average",
+                "legroom_inches": 31
+              }
+            },
+            {
+              "departure_airport": {
+                "code": "DOH",
+                "name": "Hamad International Airport"
+              },
+              "arrival_airport": {
+                "code": "IST",
+                "name": "Istanbul Airport"
+              },
+              "departure_time": "2026-12-26T13:55:00",
+              "arrival_time": "2026-12-26T18:40:00",
+              "duration": 285,
+              "airline": {
+                "code": "QR",
+                "name": "Qatar Airways"
+              },
+              "flight_number": "245",
+              "aircraft": "Boeing 777",
+              "legroom": "31 inches",
+              "cabin": "ECONOMY",
+              "amenities": {
+                "power": true,
+                "usb_power": true,
+                "in_seat_video": true,
+                "on_demand_video": true,
+                "legroom_rating": 1,
+                "power_type": "plug_and_usb",
+                "video_type": "on_demand",
+                "seat_quality": "average",
+                "legroom_inches": 31
+              }
+            }
+          ],
+          "layovers": [
+            {
+              "airport": {
+                "code": "DOH",
+                "name": "Hamad International Airport"
+              },
+              "duration": 530
+            }
+          ]
+        },
+        "return": {
+          "duration": 1630,
+          "stops": 1,
+          "legs": [
+            {
+              "departure_airport": {
+                "code": "IST",
+                "name": "Istanbul Airport"
+              },
+              "arrival_airport": {
+                "code": "DOH",
+                "name": "Hamad International Airport"
+              },
+              "departure_time": "2027-01-02T13:50:00",
+              "arrival_time": "2027-01-02T18:05:00",
+              "duration": 255,
+              "airline": {
+                "code": "QR",
+                "name": "Qatar Airways"
+              },
+              "flight_number": "240",
+              "aircraft": "Boeing 777",
+              "legroom": "31 inches",
+              "cabin": "ECONOMY",
+              "amenities": {
+                "power": true,
+                "usb_power": true,
+                "in_seat_video": true,
+                "on_demand_video": true,
+                "legroom_rating": 1,
+                "power_type": "plug_and_usb",
+                "video_type": "on_demand",
+                "seat_quality": "average",
+                "legroom_inches": 31
+              }
+            },
+            {
+              "departure_airport": {
+                "code": "DOH",
+                "name": "Hamad International Airport"
+              },
+              "arrival_airport": {
+                "code": "PVG",
+                "name": "Shanghai Pudong International Airport"
+              },
+              "departure_time": "2027-01-03T09:00:00",
+              "arrival_time": "2027-01-03T22:00:00",
+              "duration": 480,
+              "airline": {
+                "code": "QR",
+                "name": "Qatar Airways"
+              },
+              "flight_number": "872",
+              "aircraft": "Boeing 777",
+              "legroom": "31 inches",
+              "cabin": "ECONOMY",
+              "amenities": {
+                "power": true,
+                "usb_power": true,
+                "in_seat_video": true,
+                "on_demand_video": true,
+                "legroom_rating": 1,
+                "power_type": "plug_and_usb",
+                "video_type": "on_demand",
+                "seat_quality": "average",
+                "legroom_inches": 31
+              }
+            }
+          ],
+          "layovers": [
+            {
+              "airport": {
+                "code": "DOH",
+                "name": "Hamad International Airport"
+              },
+              "duration": 895,
+              "overnight": true
+            }
+          ]
+        },
+        "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpgEgoyMDI2LTEyLTI1Ih8KA1BWRxIKMjAyNi0xMi0yNRoDRE9IKgJRUjIDODcxIh8KA0RPSBIKMjAyNi0xMi0yNhoDSVNUKgJRUjIDMjQ1agcIARIDUFZHcgcIARIDSVNUGmASCjIwMjctMDEtMDIiHwoDSVNUEgoyMDI3LTAxLTAyGgNET0gqAlFSMgMyNDAiHwoDRE9IEgoyMDI3LTAxLTAzGgNQVkcqAlFSMgM4NzJqBwgBEgNJU1RyBwgBEgNQVkdAAUgBcAGCAQsI____________AZgBAQ&curr=CNY&gl=CN"
+      }
+    },
+    {
+      "query": "2026-12-25/2027-01-02",
+      "origin": "PVG",
+      "destination": "IST",
+      "marketing_codes": [
+        "QR",
+        "QR",
+        "QR",
+        "QR"
+      ],
+      "price": 5020.0,
+      "currency": "CNY",
+      "classification": "reference_only_operating_carriers_and_fees_unverified",
+      "flight": {
+        "price": 5020.0,
+        "currency": "CNY",
+        "duration": 2695,
+        "stops": 2,
+        "outbound": {
+          "duration": 1445,
+          "stops": 1,
+          "legs": [
+            {
+              "departure_airport": {
+                "code": "PVG",
+                "name": "Shanghai Pudong International Airport"
+              },
+              "arrival_airport": {
+                "code": "DOH",
+                "name": "Hamad International Airport"
+              },
+              "departure_time": "2026-12-25T23:35:00",
+              "arrival_time": "2026-12-26T05:05:00",
+              "duration": 630,
+              "airline": {
+                "code": "QR",
+                "name": "Qatar Airways"
+              },
+              "flight_number": "871",
+              "aircraft": "Boeing 777",
+              "legroom": "31 inches",
+              "cabin": "ECONOMY",
+              "amenities": {
+                "power": true,
+                "usb_power": true,
+                "in_seat_video": true,
+                "on_demand_video": true,
+                "legroom_rating": 1,
+                "power_type": "plug_and_usb",
+                "video_type": "on_demand",
+                "seat_quality": "average",
+                "legroom_inches": 31
+              }
+            },
+            {
+              "departure_airport": {
+                "code": "DOH",
+                "name": "Hamad International Airport"
+              },
+              "arrival_airport": {
+                "code": "IST",
+                "name": "Istanbul Airport"
+              },
+              "departure_time": "2026-12-26T13:55:00",
+              "arrival_time": "2026-12-26T18:40:00",
+              "duration": 285,
+              "airline": {
+                "code": "QR",
+                "name": "Qatar Airways"
+              },
+              "flight_number": "245",
+              "aircraft": "Boeing 777",
+              "legroom": "31 inches",
+              "cabin": "ECONOMY",
+              "amenities": {
+                "power": true,
+                "usb_power": true,
+                "in_seat_video": true,
+                "on_demand_video": true,
+                "legroom_rating": 1,
+                "power_type": "plug_and_usb",
+                "video_type": "on_demand",
+                "seat_quality": "average",
+                "legroom_inches": 31
+              }
+            }
+          ],
+          "layovers": [
+            {
+              "airport": {
+                "code": "DOH",
+                "name": "Hamad International Airport"
+              },
+              "duration": 530
+            }
+          ]
+        },
+        "return": {
+          "duration": 1250,
+          "stops": 1,
+          "legs": [
+            {
+              "departure_airport": {
+                "code": "IST",
+                "name": "Istanbul Airport"
+              },
+              "arrival_airport": {
+                "code": "DOH",
+                "name": "Hamad International Airport"
+              },
+              "departure_time": "2027-01-02T20:10:00",
+              "arrival_time": "2027-01-03T00:25:00",
+              "duration": 255,
+              "airline": {
+                "code": "QR",
+                "name": "Qatar Airways"
+              },
+              "flight_number": "246",
+              "aircraft": "Boeing 777",
+              "legroom": "31 inches",
+              "cabin": "ECONOMY",
+              "amenities": {
+                "power": true,
+                "usb_power": true,
+                "in_seat_video": true,
+                "on_demand_video": true,
+                "legroom_rating": 1,
+                "power_type": "plug_and_usb",
+                "video_type": "on_demand",
+                "seat_quality": "average",
+                "legroom_inches": 31
+              }
+            },
+            {
+              "departure_airport": {
+                "code": "DOH",
+                "name": "Hamad International Airport"
+              },
+              "arrival_airport": {
+                "code": "PVG",
+                "name": "Shanghai Pudong International Airport"
+              },
+              "departure_time": "2027-01-03T09:00:00",
+              "arrival_time": "2027-01-03T22:00:00",
+              "duration": 480,
+              "airline": {
+                "code": "QR",
+                "name": "Qatar Airways"
+              },
+              "flight_number": "872",
+              "aircraft": "Boeing 777",
+              "legroom": "31 inches",
+              "cabin": "ECONOMY",
+              "amenities": {
+                "power": true,
+                "usb_power": true,
+                "in_seat_video": true,
+                "on_demand_video": true,
+                "legroom_rating": 1,
+                "power_type": "plug_and_usb",
+                "video_type": "on_demand",
+                "seat_quality": "average",
+                "legroom_inches": 31
+              }
+            }
+          ],
+          "layovers": [
+            {
+              "airport": {
+                "code": "DOH",
+                "name": "Hamad International Airport"
+              },
+              "duration": 515
+            }
+          ]
+        },
+        "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpgEgoyMDI2LTEyLTI1Ih8KA1BWRxIKMjAyNi0xMi0yNRoDRE9IKgJRUjIDODcxIh8KA0RPSBIKMjAyNi0xMi0yNhoDSVNUKgJRUjIDMjQ1agcIARIDUFZHcgcIARIDSVNUGmASCjIwMjctMDEtMDIiHwoDSVNUEgoyMDI3LTAxLTAyGgNET0gqAlFSMgMyNDYiHwoDRE9IEgoyMDI3LTAxLTAzGgNQVkcqAlFSMgM4NzJqBwgBEgNJU1RyBwgBEgNQVkdAAUgBcAGCAQsI____________AZgBAQ&curr=CNY&gl=CN"
+      }
+    },
+    {
+      "query": "2026-12-25/2027-01-02",
+      "origin": "PVG",
+      "destination": "IST",
+      "marketing_codes": [
+        "QR",
+        "QR",
+        "QR",
+        "QR"
+      ],
+      "price": 5020.0,
+      "currency": "CNY",
+      "classification": "reference_only_operating_carriers_and_fees_unverified",
+      "flight": {
+        "price": 5020.0,
+        "currency": "CNY",
+        "duration": 2255,
+        "stops": 2,
+        "outbound": {
+          "duration": 1445,
+          "stops": 1,
+          "legs": [
+            {
+              "departure_airport": {
+                "code": "PVG",
+                "name": "Shanghai Pudong International Airport"
+              },
+              "arrival_airport": {
+                "code": "DOH",
+                "name": "Hamad International Airport"
+              },
+              "departure_time": "2026-12-25T23:35:00",
+              "arrival_time": "2026-12-26T05:05:00",
+              "duration": 630,
+              "airline": {
+                "code": "QR",
+                "name": "Qatar Airways"
+              },
+              "flight_number": "871",
+              "aircraft": "Boeing 777",
+              "legroom": "31 inches",
+              "cabin": "ECONOMY",
+              "amenities": {
+                "power": true,
+                "usb_power": true,
+                "in_seat_video": true,
+                "on_demand_video": true,
+                "legroom_rating": 1,
+                "power_type": "plug_and_usb",
+                "video_type": "on_demand",
+                "seat_quality": "average",
+                "legroom_inches": 31
+              }
+            },
+            {
+              "departure_airport": {
+                "code": "DOH",
+                "name": "Hamad International Airport"
+              },
+              "arrival_airport": {
+                "code": "IST",
+                "name": "Istanbul Airport"
+              },
+              "departure_time": "2026-12-26T13:55:00",
+              "arrival_time": "2026-12-26T18:40:00",
+              "duration": 285,
+              "airline": {
+                "code": "QR",
+                "name": "Qatar Airways"
+              },
+              "flight_number": "245",
+              "aircraft": "Boeing 777",
+              "legroom": "31 inches",
+              "cabin": "ECONOMY",
+              "amenities": {
+                "power": true,
+                "usb_power": true,
+                "in_seat_video": true,
+                "on_demand_video": true,
+                "legroom_rating": 1,
+                "power_type": "plug_and_usb",
+                "video_type": "on_demand",
+                "seat_quality": "average",
+                "legroom_inches": 31
+              }
+            }
+          ],
+          "layovers": [
+            {
+              "airport": {
+                "code": "DOH",
+                "name": "Hamad International Airport"
+              },
+              "duration": 530
+            }
+          ]
+        },
+        "return": {
+          "duration": 810,
+          "stops": 1,
+          "legs": [
+            {
+              "departure_airport": {
+                "code": "IST",
+                "name": "Istanbul Airport"
+              },
+              "arrival_airport": {
+                "code": "DOH",
+                "name": "Hamad International Airport"
+              },
+              "departure_time": "2027-01-02T20:10:00",
+              "arrival_time": "2027-01-03T00:25:00",
+              "duration": 255,
+              "airline": {
+                "code": "QR",
+                "name": "Qatar Airways"
+              },
+              "flight_number": "246",
+              "aircraft": "Boeing 777",
+              "legroom": "31 inches",
+              "cabin": "ECONOMY",
+              "amenities": {
+                "power": true,
+                "usb_power": true,
+                "in_seat_video": true,
+                "on_demand_video": true,
+                "legroom_rating": 1,
+                "power_type": "plug_and_usb",
+                "video_type": "on_demand",
+                "seat_quality": "average",
+                "legroom_inches": 31
+              }
+            },
+            {
+              "departure_airport": {
+                "code": "DOH",
+                "name": "Hamad International Airport"
+              },
+              "arrival_airport": {
+                "code": "PVG",
+                "name": "Shanghai Pudong International Airport"
+              },
+              "departure_time": "2027-01-03T01:40:00",
+              "arrival_time": "2027-01-03T14:40:00",
+              "duration": 480,
+              "airline": {
+                "code": "QR",
+                "name": "Qatar Airways"
+              },
+              "flight_number": "870",
+              "aircraft": "Boeing 777",
+              "legroom": "31 inches",
+              "cabin": "ECONOMY",
+              "amenities": {
+                "power": true,
+                "usb_power": true,
+                "in_seat_video": true,
+                "on_demand_video": true,
+                "legroom_rating": 1,
+                "power_type": "plug_and_usb",
+                "video_type": "on_demand",
+                "seat_quality": "average",
+                "legroom_inches": 31
+              }
+            }
+          ],
+          "layovers": [
+            {
+              "airport": {
+                "code": "DOH",
+                "name": "Hamad International Airport"
+              },
+              "duration": 75
+            }
+          ]
+        },
+        "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpgEgoyMDI2LTEyLTI1Ih8KA1BWRxIKMjAyNi0xMi0yNRoDRE9IKgJRUjIDODcxIh8KA0RPSBIKMjAyNi0xMi0yNhoDSVNUKgJRUjIDMjQ1agcIARIDUFZHcgcIARIDSVNUGmASCjIwMjctMDEtMDIiHwoDSVNUEgoyMDI3LTAxLTAyGgNET0gqAlFSMgMyNDYiHwoDRE9IEgoyMDI3LTAxLTAzGgNQVkcqAlFSMgM4NzBqBwgBEgNJU1RyBwgBEgNQVkdAAUgBcAGCAQsI____________AZgBAQ&curr=CNY&gl=CN"
+      }
+    }
+  ]
+}
