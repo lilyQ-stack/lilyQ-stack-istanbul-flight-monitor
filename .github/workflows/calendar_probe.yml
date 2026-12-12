@@ -1,0 +1,34 @@
+name: Flight calendar probe
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/calendar_probe.yml'
+permissions:
+  contents: write
+concurrency:
+  group: flight-pilot
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          git clone --depth 1 https://github.com/aliocakci44/flight-price-calendar.git "$RUNNER_TEMP/calendar"
+          git -C "$RUNNER_TEMP/calendar" rev-parse HEAD
+          python scripts/calendar_probe.py "$RUNNER_TEMP/calendar"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: calendar-probe
+          path: data/calendar_probe/
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/calendar_probe
+          git diff --cached --quiet || (git commit -m "Save calendar probe evidence" && git push)
