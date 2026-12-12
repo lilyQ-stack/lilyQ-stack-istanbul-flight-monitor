@@ -1,0 +1,67 @@
+{
+  "scope": "one-way date screening only, not verified round-trip prices",
+  "records": [
+    {
+      "origin": "PVG",
+      "destination": "IST",
+      "from_date": "2026-12-13",
+      "to_date": "2027-01-11",
+      "currency": "CNY",
+      "trip_type": "one_way",
+      "checked_at": "2026-12-12T08:12:40.483905+00:00",
+      "raw": ")]}'\n\n[[\"wrb.fr\",null,null,null,null,[9]],[\"di\",46],[\"af.httprm\",46,\"6006064487453723627\",6]]",
+      "error": "calendar RPC rejection (gRPC code 9)",
+      "status": "restricted_or_suspected"
+    },
+    {
+      "origin": "HGH",
+      "destination": "IST",
+      "from_date": "2026-12-13",
+      "to_date": "2027-01-11",
+      "currency": "CNY",
+      "trip_type": "one_way",
+      "checked_at": "2026-12-12T08:12:40.713087+00:00",
+      "status": "skipped_restricted"
+    },
+    {
+      "origin": "NKG",
+      "destination": "IST",
+      "from_date": "2026-12-13",
+      "to_date": "2027-01-11",
+      "currency": "CNY",
+      "trip_type": "one_way",
+      "checked_at": "2026-12-12T08:12:40.713104+00:00",
+      "status": "skipped_restricted"
+    },
+    {
+      "origin": "PVG",
+      "destination": "SAW",
+      "from_date": "2026-12-13",
+      "to_date": "2027-01-11",
+      "currency": "CNY",
+      "trip_type": "one_way",
+      "checked_at": "2026-12-12T08:12:40.713107+00:00",
+      "status": "skipped_restricted"
+    },
+    {
+      "origin": "HGH",
+      "destination": "SAW",
+      "from_date": "2026-12-13",
+      "to_date": "2027-01-11",
+      "currency": "CNY",
+      "trip_type": "one_way",
+      "checked_at": "2026-12-12T08:12:40.713110+00:00",
+      "status": "skipped_restricted"
+    },
+    {
+      "origin": "NKG",
+      "destination": "SAW",
+      "from_date": "2026-12-13",
+      "to_date": "2027-01-11",
+      "currency": "CNY",
+      "trip_type": "one_way",
+      "checked_at": "2026-12-12T08:12:40.713113+00:00",
+      "status": "skipped_restricted"
+    }
+  ]
+}
